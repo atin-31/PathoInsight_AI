@@ -1,6 +1,5 @@
 # PathoInsight AI 🧬
 **Hệ thống hỗ trợ chẩn đoán ung thư qua ảnh giải phẫu bệnh**
-*Dự án tham dự Hội thi Tin học trẻ toàn quốc lần thứ XXXII - 2026*
 
 ## 🌟 Giới thiệu
 PathoInsight AI ứng dụng kiến trúc **Sparse Routing Attention** để phân tích các mẫu ảnh mô bệnh học khổng lồ, giúp bác sĩ xác định nhanh chóng các vùng tế bào ác tính với độ chính xác cao và có khả năng giải thích (XAI).
@@ -17,4 +16,3 @@ PathoInsight AI ứng dụng kiến trúc **Sparse Routing Attention** để ph�
 
 ## 👨‍ Tác giả
 - **Thí sinh:** Lê Vũ Anh Tin
-- **Bảng dự thi:** D3 - Sản phẩm sáng tạo
